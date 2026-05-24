@@ -1,2 +1,1 @@
-# Personal-Profile
-A personal portfolio website built using core technologies to showcase my work
+This is a simple portfolio website built using core technologies to showcase my work
